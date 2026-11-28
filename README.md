@@ -1,6 +1,6 @@
 # QScan — Local Code Quality Scanner
 
-[![CI](https://github.com/OWNER/qscan/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/qscan/actions/workflows/ci.yml)
+[![CI](https://github.com/HQ517849023/qscan/actions/workflows/ci.yml/badge.svg)](https://github.com/HQ517849023/qscan/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org)
 

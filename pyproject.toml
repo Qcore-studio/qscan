@@ -9,13 +9,17 @@ description = "A zero-dependency, multi-language code quality and log scanner"
 readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
-authors = [{name = "QScan Contributors"}]
+authors = [{name = "HQ517849023", email = "517849023@qq.com"}]
 keywords = ["code-quality", "static-analysis", "lint", "logs", "report"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.8",
   "License :: OSI Approved :: MIT License",
 ]
+
+[project.urls]
+Homepage = "https://github.com/HQ517849023/qscan"
+Repository = "https://github.com/HQ517849023/qscan"
 
 [project.scripts]
 qscan = "qscan.cli:main"
