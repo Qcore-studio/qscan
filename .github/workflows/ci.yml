@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-22.04
+            python: "3.8"
+          - os: ubuntu-22.04
+            python: "3.11"
+          - os: ubuntu-22.04
+            python: "3.13"
+          - os: windows-latest
+            python: "3.8"
+          - os: windows-latest
+            python: "3.11"
+          - os: windows-latest
+            python: "3.13"
+          - os: macos-13
+            python: "3.8"
+          - os: macos-latest
+            python: "3.11"
+          - os: macos-latest
+            python: "3.13"
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run tests (stdlib only, no dependencies installed)
+        run: python -m unittest discover -s tests -v
+      - name: Smoke scan
+        run: python -m qscan qscan -o ci-report --format json
